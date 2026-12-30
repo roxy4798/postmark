@@ -1,4 +1,4 @@
-# Submission drafts — owner approves exact text before anything is sent
+# Submission drafts, owner approves exact text before anything is sent
 
 Placeholders in [brackets] are filled only after deploy. Nothing here has
 been posted, published, or submitted.
@@ -7,7 +7,7 @@ been posted, published, or submitted.
 
 - Name: Nexo Roxy
 - Email: [owner email on the Fly account]
-- Agent name: Duepost (repo/folder keep the working name postmark-sprite)
+- Agent name: Lusi (repo/folder keep the working name postmark-sprite)
 - Connector used: GitHub (Sprites connector gateway; key stays off the Sprite)
 - Code link: [public GitHub repo URL]
 - Demo link: [public Sprite URL]
@@ -15,20 +15,21 @@ been posted, published, or submitted.
 
 Description (two sentences, as the form asks):
 
-> Duepost is a personal agent that lives on a Sprite like a small post
-> office: letters and GitHub issues come in, every promise is stamped with
-> its due date in the sender's exact words, questions wait in one pile, and
-> instruction-like mail is quarantined. It fetches issues through a Sprites
-> GitHub connector, so the credential never enters the machine, and it
-> drafts replies for the owner to send.
+> Lusi is a personal agent that lives on a Sprite and weaves every promise
+> in your GitHub issues and letters into cloth patterned from the sender's
+> exact words, so one changed word changes the pattern and a gold thread
+> verifies each band. It fetches issues through a Sprites GitHub connector,
+> so the credential never enters the machine, holds back instruction-like
+> mail, and drafts replies for the owner to send.
 
 ## Social post draft (short demo, tag @flydotio)
 
-> My Hack-mas agent is a post office. Duepost lives on a Fly Sprite,
-> stamps every promise in your letters and GitHub issues with its due date
-> in the sender's exact words, quarantines instruction-like mail, and
-> forgets single sentences on request. Issues arrive through a Sprites
-> connector — the key never enters the machine.
+> Sam is 3 days late, and the cloth proves it. Lusi lives on a Fly Sprite
+> and weaves every promise in my letters and GitHub issues into a band
+> patterned from the sender's exact words. Pull the gold thread and each
+> band verifies. Instruction-like mail is held back, single sentences can
+> be forgotten, and issues arrive through a Sprites connector so the key
+> never enters the machine.
 >
 > Demo: [public Sprite URL]
 > Code: [public GitHub repo URL]
@@ -36,13 +37,13 @@ Description (two sentences, as the form asks):
 > @flydotio #Hackmas
 
 Attach: desktop screenshot + mobile screenshot, ideally after a real
-connector proof so the page shows live issues on the desk.
+connector proof so the page shows live issues on the board.
 
 ## Repo publish draft
 
 - Repo name: `postmark-sprite`
-- Description: "Duepost — a personal agent on a Fly Sprite that stamps
-  promises in your letters and GitHub issues. Hack-mas 2026."
+- Description: "Lusi, a personal agent on a Fly Sprite that puts
+  promises woven from exact words in your letters and GitHub issues. Hack-mas 2026."
 - Visibility: public, MIT licence, no secrets (scan before push: the only
   token-shaped strings are redaction test fixtures).
 - Homepage: [public Sprite URL]
@@ -50,9 +51,9 @@ connector proof so the page shows live issues on the desk.
 ## Pre-submit checklist
 
 - [ ] Sprite created, `http:8080` service registered, URL public
-- [ ] GitHub connector granted to the Sprite; **Prove connector** on the
+- [ ] GitHub connector granted to the Sprite; **Check connector** on the
       live page says proven with an open-issue count
-- [ ] **Fetch open issues** lands real issues on the desk; screenshot taken
+- [ ] **Fetch open issues** lands real issues on the board; screenshot taken
 - [ ] `/health` answers 200 from outside; page checked on phone + desktop
 - [ ] Repo public, README renders, tests pass from a fresh clone
 - [ ] Post published tagging @flydotio; post link copied

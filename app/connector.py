@@ -1,6 +1,21 @@
 import json, os, re, subprocess, urllib.error, urllib.parse, urllib.request
 
 REPO = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})/[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}$")
+GATEWAY_URL = re.compile(r"https?://[^\s\"']+/gateway/github/[^\s\"'/]+")
+
+def _discover_gateway():
+    """Inside a Sprite, ask sprite-env for the granted GitHub gateway base.
+
+    Returns "" anywhere else. The gateway base is not a secret; the
+    credential stays in the Fly organization, outside the Sprite.
+    """
+    try:
+        out = subprocess.run(["sprite-env", "connectors", "find", "github"],
+                             capture_output=True, text=True, timeout=10)
+    except Exception:
+        return ""
+    m = GATEWAY_URL.search((out.stdout or "") + "\n" + (out.stderr or ""))
+    return m.group(0).rstrip("/") if m else ""
 
 class Gateway:
     """Sprites connector: key stays outside Sprite, never send Authorization.
@@ -12,19 +27,11 @@ class Gateway:
     """
     def __init__(self, base=None, opener=None):
         self.base = (base or os.environ.get("SPRITES_GATEWAY_BASE", "")).rstrip("/")
-        if not re.search(r"/gateway/github/[^/\s]+$", self.base):
-            self.base = self._discover() or self.base
+        # A base without the connector id segment answers HTTP 404 from the
+        # gateway; rediscover the full base inside the Sprite instead.
+        if base is None and not GATEWAY_URL.fullmatch(self.base or ""):
+            self.base = _discover_gateway() or self.base
         self.opener = opener or urllib.request.urlopen
-
-    @staticmethod
-    def _discover():
-        try:
-            out = subprocess.run(["sprite-env", "connectors", "find", "github"],
-                                 capture_output=True, text=True, timeout=10)
-        except Exception:
-            return ""
-        m = re.search(r"https?://[^\s\"']+/gateway/github/[^/\s\"']+", (out.stdout or "") + (out.stderr or ""))
-        return m.group(0).rstrip("/") if m else ""
 
     def _repo(self, repo):
         repo = (repo or os.environ.get("POSTMARK_GITHUB_REPO", "")).strip()

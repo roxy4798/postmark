@@ -1,4 +1,4 @@
-# Deploy Duepost on a Sprite — exact steps
+# Deploy Lusi on a Sprite — exact steps
 
 Prereqs: Fly.io account on the Free plan ($1 welcome credit, no card — do not
 add a card), flyctl v0.5.34 or later (`fly version`), `fly auth login` done.
@@ -19,7 +19,7 @@ fly sprites url postmark        # prints the Sprite URL (private for now)
 Organization → **Connectors** → **Add connection** → **GitHub** → approve the
 GitHub OAuth consent. Open the new connector and grant access to the
 `postmark` Sprite (deny-by-default policy: allow only this Sprite, and only
-the GitHub paths Duepost needs — reading issues and posting comments).
+the GitHub paths Lusi needs — reading issues and posting comments).
 This consent is the owner's step; nobody else can click it.
 
 ## 3. Copy the code in and register the service
@@ -36,7 +36,7 @@ bash scripts/setup-sprite.sh
 ```
 
 The script runs the unit tests, prints the connector gateway base from
-`sprite-env connectors find github`, and registers Duepost as the `http`
+`sprite-env connectors find github`, and registers Lusi as the `http`
 service on port 8080 with state on the Sprite disk
 (`POSTMARK_STATE=$HOME/postmark-state.json`). If it cannot find a granted
 GitHub connector it stops and says so — fix step 2 first.
@@ -58,7 +58,7 @@ fly sprites config update postmark --url-auth public
 curl -s https://<sprite-url>/health
 ```
 
-Open the URL, type the GitHub `owner/name`, press **Prove connector**. It
+Open the URL, type the GitHub `owner/name`, press **Check connector**. It
 must say *Connector proven live* with an open-issue count — that is a real
 gateway call from inside the Sprite, with no Authorization header and no key
 on the machine. Then **Fetch open issues** and watch them land on the desk.

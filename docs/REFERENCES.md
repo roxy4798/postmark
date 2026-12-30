@@ -18,11 +18,11 @@ parent agent should re-verify in Bos's browser before any deploy/submit.
   https://tipstat.com/hackathon/memory-hack-2026/ : Python stdlib + SQLite,
   every message kept word for word, fact version chains, no model calls for
   app state. Runner-up: "forget" cuts just the one sentence.
-  → Duepost keeps exact letter words, deterministic parsing, forget removes
+  → Lusi keeps exact letter words, deterministic parsing, forget removes
   only matching sentences, Rp0 stdlib, no model needed.
 - Builder × Agent-Native grand prize pattern (Muscle Memory / Verbatim):
   AI takes grunt work, important calls stay human, exact words not paraphrase.
-  → Duepost drafts, human sends; promises quoted exact, never summarised.
+  → Lusi drafts, human sends; promises quoted exact, never summarised.
 - Big live product adapted, not copied: Linear Triage —
   https://linear.app/docs/triage-manage-unplanned-work : one inbox for work
   arriving from outside, unreviewed work kept separate, few clear exits.
@@ -33,4 +33,4 @@ parent agent should re-verify in Bos's browser before any deploy/submit.
   (index rail, letter sheet, piles, bottom strip) — no black/lime cards,
   no JSON output shown to the user, no generic dashboard.
 - Rejected here: approval/payment patterns (Mercury/Ramp/SecondYes).
-  Duepost never approves or pays; it remembers promises and drafts.
+  Lusi never approves or pays; it remembers promises and drafts.
