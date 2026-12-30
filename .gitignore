@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+postmark-state.json
+postmark-state.json.tmp
+postmark-state.json.corrupt
