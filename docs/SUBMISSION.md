@@ -9,8 +9,8 @@ been posted, published, or submitted.
 - Email: [owner email on the Fly account]
 - Agent name: Lusi (repo/folder keep the working name postmark-sprite)
 - Connector used: GitHub (Sprites connector gateway; key stays off the Sprite)
-- Code link: [public GitHub repo URL]
-- Demo link: [public Sprite URL]
+- Code link: https://github.com/roxy4798/postmark
+- Demo link: https://postmark-cas2s.sprites.app
 - Post link: [X/Bluesky/LinkedIn/Reddit post tagging @flydotio]
 
 Description (two sentences, as the form asks):
@@ -31,8 +31,8 @@ Description (two sentences, as the form asks):
 > be forgotten, and issues arrive through a Sprites connector so the key
 > never enters the machine.
 >
-> Demo: [public Sprite URL]
-> Code: [public GitHub repo URL]
+> Demo: https://postmark-cas2s.sprites.app
+> Code: https://github.com/roxy4798/postmark
 >
 > @flydotio #Hackmas
 
@@ -41,12 +41,12 @@ connector proof so the page shows live issues on the board.
 
 ## Repo publish draft
 
-- Repo name: `postmark-sprite`
+- Repo name: `postmark`
 - Description: "Lusi, a personal agent on a Fly Sprite that puts
   promises woven from exact words in your letters and GitHub issues. Hack-mas 2026."
 - Visibility: public, MIT licence, no secrets (scan before push: the only
   token-shaped strings are redaction test fixtures).
-- Homepage: [public Sprite URL]
+- Homepage: https://postmark-cas2s.sprites.app
 
 ## Pre-submit checklist
 
