@@ -1,5 +1,8 @@
 # Lusi. Warp threads, held taut.
 
+By Nexo Roxy. Demo: https://postmark-cas2s.sprites.app ·
+Code: https://github.com/roxy4798/postmark
+
 A personal agent for Fly.io Hack-mas that lives on a Sprite. Every promise
 in your GitHub issues and letters becomes one band of cloth, patterned from
 the sender's exact words by SHA-256, so changing one word changes the cloth.
